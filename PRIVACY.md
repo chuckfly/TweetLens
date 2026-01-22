@@ -155,8 +155,7 @@ TweetLens 不针对 13 岁以下儿童，也不会故意收集儿童的个人信
 
 如有隐私相关问题或疑虑，请通过以下方式联系：
 
-- **GitHub Issues**: [https://github.com/yourusername/TweetLens/issues](https://github.com/yourusername/TweetLens/issues)
-- **邮箱**: [your-email@example.com]
+- **GitHub Issues**: [https://github.com/openAgi2/TweetLens/issues](https://github.com/openAgi2/TweetLens/issues)
 
 ---
 
@@ -164,7 +163,7 @@ TweetLens 不针对 13 岁以下儿童，也不会故意收集儿童的个人信
 
 TweetLens 是完全开源的项目：
 
-- **源代码**: [https://github.com/yourusername/TweetLens](https://github.com/yourusername/TweetLens)
+- **源代码**: [https://github.com/openAgi2/TweetLens](https://github.com/openAgi2/TweetLens)
 - **许可证**: MIT License
 - 欢迎审查代码，确认我们的隐私承诺
 

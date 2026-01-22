@@ -8,7 +8,7 @@
 
 ### 1. 下载插件
 
-访问 [GitHub Releases](https://github.com/yourusername/TweetLens/releases) 下载最新版本：
+访问 [GitHub Releases](https://github.com/openAgi2/TweetLens/releases) 下载最新版本：
 
 - **文件名**：`TweetLens-v0.3.0.zip`
 - **大小**：约 200KB
@@ -57,7 +57,7 @@ chrome://extensions/
 
 ```bash
 # 克隆仓库
-git clone https://github.com/yourusername/TweetLens.git
+git clone https://github.com/openAgi2/TweetLens.git
 cd TweetLens
 
 # 安装依赖
@@ -183,7 +183,7 @@ npm run build
 ### 问题 4：更新插件
 
 **手动更新方法**：
-1. 访问 [GitHub Releases](https://github.com/yourusername/TweetLens/releases)
+1. 访问 [GitHub Releases](https://github.com/openAgi2/TweetLens/releases)
 2. 下载最新版本
 3. 解压到原位置（覆盖旧文件）
 4. 访问 `chrome://extensions/`
@@ -216,8 +216,8 @@ npm run build
 
 ## 💬 反馈与支持
 
-- **GitHub Issues**: [提交问题](https://github.com/yourusername/TweetLens/issues)
-- **文档**: [查看文档](https://github.com/yourusername/TweetLens)
+- **GitHub Issues**: [提交问题](https://github.com/openAgi2/TweetLens/issues)
+- **文档**: [查看文档](https://github.com/openAgi2/TweetLens)
 
 ---
 

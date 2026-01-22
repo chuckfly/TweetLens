@@ -1,13 +1,13 @@
 # TweetLens - 推文透视镜
 
-[![GitHub release](https://img.shields.io/github/v/release/chuckfly/TweetLens)](https://github.com/chuckfly/TweetLens/releases)
+[![GitHub release](https://img.shields.io/github/v/release/openAgi2/TweetLens)](https://github.com/openAgi2/TweetLens/releases)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 
 一款 Chrome 浏览器插件，使用 AI 大模型自动分析 X (Twitter) 推文内容，识别政治倾向、信息质量和潜在风险。
 
 ## 📦 下载安装
 
-[**📥 下载最新版本 (v0.3.0)**](https://github.com/chuckfly/TweetLens/releases/latest/download/TweetLens-v0.3.0.zip)
+[**📥 下载最新版本 (v0.3.0)**](https://github.com/openAgi2/TweetLens/releases/latest/download/TweetLens-v0.3.0.zip)
 
 详细安装步骤：[INSTALL.md](./INSTALL.md)
 
@@ -27,7 +27,7 @@
 
 ```bash
 # 克隆项目
-git clone https://github.com/yourusername/TweetLens.git
+git clone https://github.com/openAgi2/TweetLens.git
 cd TweetLens
 
 # 安装依赖
@@ -56,17 +56,6 @@ npm run build
    - **Model**: 选择模型（推荐 Gemini 2.5 Flash）
 3. 点击「测试连接」验证配置
 4. 保存设置
-
-## 标签说明
-
-| 类别 | 标签示例 |
-|------|----------|
-| 政治光谱 | 左翼、右翼、极左、极右 |
-| 立场倾向 | 反美、反华、反川 |
-| 信息质量 | 讽刺、断章取义、未经证实 |
-| 修辞手法 | 诉诸情绪、阴谋叙事、威胁恐吓 |
-| 特殊来源 | 听床师、轮媒风格、官媒风格 |
-| 风险标签 | 割韭菜、鸡汤、煽动仇恨 |
 
 ## 技术栈
 
