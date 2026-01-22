@@ -1,6 +1,15 @@
 # TweetLens - 推文透视镜
 
+[![GitHub release](https://img.shields.io/github/v/release/chuckfly/TweetLens)](https://github.com/chuckfly/TweetLens/releases)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+
 一款 Chrome 浏览器插件，使用 AI 大模型自动分析 X (Twitter) 推文内容，识别政治倾向、信息质量和潜在风险。
+
+## 📦 下载安装
+
+[**📥 下载最新版本 (v0.3.0)**](https://github.com/chuckfly/TweetLens/releases/latest/download/TweetLens-v0.3.0.zip)
+
+详细安装步骤：[INSTALL.md](./INSTALL.md)
 
 ## 功能特点
 
