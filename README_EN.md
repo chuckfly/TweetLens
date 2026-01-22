@@ -15,7 +15,7 @@ Detailed installation steps: [INSTALL.md](./INSTALL.md)
 
 - 🔍 **Auto Analysis**: Automatically analyzes content while browsing tweets
 - 🏷️ **Multi-dimensional Tags**: Political spectrum, stance orientation, information quality, rhetorical techniques, risk alerts
-- 🎯 **Precise Recognition**: Identifies characteristic content like conspiracy theories, propaganda styles, and scams
+- 🎯 **Precise Recognition**: Identifies characteristic content like conspiracy theories, fantasies, and scams
 - 💾 **Local Cache**: Analysis results cached for 12 hours to prevent memory/disk overflow
 - 🔄 **Auto Retry**: Automatically retries after 5 seconds on failure (up to 3 attempts)
 - 🚀 **Performance Optimization**: Loads sequentially from top to bottom with progressive delays to distribute traffic
