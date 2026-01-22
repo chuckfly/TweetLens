@@ -24,3 +24,20 @@ npm-debug.log*
 
 # Cache
 .cache/
+
+# Development docs (internal use only)
+API-SUPPORT.md
+HANDOVER.md
+PRD.md
+PUBLISH.md
+QUICKREF.md
+SUMMARY.md
+TEST.md
+TROUBLESHOOTING.md
+v0.2-UPDATE.md
+v0.3-UPDATE.md
+审查报告.md
+GITHUB-RELEASE.md
+
+# Release packages
+*.zip
