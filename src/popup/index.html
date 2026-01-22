@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TweetLens</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="popup">
+    <header>
+      <div class="logo">🔍</div>
+      <h1>TweetLens</h1>
+    </header>
+
+    <div class="toggle-section">
+      <span id="statusText">已启用</span>
+      <label class="toggle">
+        <input type="checkbox" id="enableToggle" checked>
+        <span class="toggle-slider"></span>
+      </label>
+    </div>
+
+    <div class="stats-section">
+      <div class="stat-item">
+        <span class="stat-value" id="analyzedCount">0</span>
+        <span class="stat-label">已分析</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-value" id="apiCallCount">0</span>
+        <span class="stat-label">API 调用</span>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="openSettings" class="btn">⚙️ 设置</button>
+    </div>
+
+    <footer>
+      <span class="version">v0.1.0</span>
+    </footer>
+  </div>
+
+  <script type="module" src="index.ts"></script>
+</body>
+</html>

@@ -1,0 +1,341 @@
+.tweetlens-tag-container {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 8px 12px;
+  margin: 8px 16px;
+  background-color: rgba(0, 0, 0, 0.03);
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.4;
+  width: calc(100% - 32px);
+  box-sizing: border-box;
+  transition: background-color 0.15s ease;
+}
+
+.tweetlens-tag-container:hover {
+  background-color: rgba(0, 0, 0, 0.06);
+}
+
+@media (prefers-color-scheme: dark) {
+  .tweetlens-tag-container {
+    background-color: rgba(255, 255, 255, 0.05);
+  }
+  
+  .tweetlens-tag-container:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+  }
+}
+
+.tweetlens-prefix {
+  color: #536471;
+  font-weight: 500;
+  margin-right: 4px;
+}
+
+@media (prefers-color-scheme: dark) {
+  .tweetlens-prefix {
+    color: #8b98a5;
+  }
+}
+
+.tweetlens-tags-wrapper {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.tweetlens-separator {
+  color: #536471;
+  margin: 0 2px;
+}
+
+@media (prefers-color-scheme: dark) {
+  .tweetlens-separator {
+    color: #8b98a5;
+  }
+}
+
+.tweetlens-tag {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.tweetlens-loading .tweetlens-prefix {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tweetlens-loading .tweetlens-prefix::after {
+  content: '';
+  width: 14px;
+  height: 14px;
+  border: 2px solid #ccd6dd;
+  border-top-color: #1da1f2;
+  border-radius: 50%;
+  animation: tweetlens-spin 0.8s linear infinite;
+}
+
+@keyframes tweetlens-spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes tweetlens-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@media (prefers-color-scheme: dark) {
+  .tweetlens-loading .tweetlens-prefix::after {
+    border-color: #38444d;
+    border-top-color: #1da1f2;
+  }
+}
+
+.tweetlens-error .tweetlens-prefix {
+  color: #f4212e;
+}
+
+.tweetlens-retry-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 0 4px;
+  margin-left: 8px;
+  color: #1da1f2;
+  transition: transform 0.2s ease;
+  line-height: 1;
+}
+
+.tweetlens-retry-btn:hover {
+  transform: rotate(90deg);
+}
+
+.tweetlens-retry-btn:active {
+  transform: rotate(180deg);
+}
+
+@media (prefers-color-scheme: dark) {
+  .tweetlens-error .tweetlens-prefix {
+    color: #ff6b6b;
+  }
+  
+  .tweetlens-retry-btn {
+    color: #1da1f2;
+  }
+}
+
+.tweetlens-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10001;
+  animation: tweetlens-fade-in 0.15s ease;
+}
+
+@keyframes tweetlens-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.tweetlens-modal-content {
+  background: #ffffff;
+  border-radius: 16px;
+  max-width: 420px;
+  width: 90%;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  animation: tweetlens-slide-up 0.2s ease;
+}
+
+@keyframes tweetlens-slide-up {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.tweetlens-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid #e1e8ed;
+}
+
+.tweetlens-modal-header h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #14171a;
+}
+
+.tweetlens-modal-close {
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #657786;
+  padding: 0;
+  line-height: 1;
+  transition: color 0.15s;
+}
+
+.tweetlens-modal-close:hover {
+  color: #14171a;
+}
+
+.tweetlens-modal-body {
+  padding: 16px 20px;
+}
+
+.tweetlens-modal-section {
+  margin-bottom: 16px;
+}
+
+.tweetlens-modal-section:last-child {
+  margin-bottom: 0;
+}
+
+.tweetlens-modal-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #657786;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
+
+.tweetlens-modal-value {
+  font-size: 16px;
+  color: #14171a;
+  font-weight: 500;
+}
+
+.tweetlens-modal-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tweetlens-modal-tag {
+  display: inline-block;
+  padding: 4px 10px;
+  background: #e8f4fd;
+  color: #1da1f2;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.tweetlens-modal-confidence {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.tweetlens-confidence-bar {
+  flex: 1;
+  height: 8px;
+  background: #e1e8ed;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.tweetlens-confidence-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.tweetlens-confidence-text {
+  font-size: 16px;
+  font-weight: 700;
+  min-width: 48px;
+  text-align: right;
+}
+
+.tweetlens-modal-reason {
+  font-size: 14px;
+  color: #14171a;
+  line-height: 1.6;
+  background: #f5f8fa;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.tweetlens-modal-footer {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #e1e8ed;
+}
+
+.tweetlens-modal-meta {
+  font-size: 11px;
+  color: #8899a6;
+}
+
+@media (prefers-color-scheme: dark) {
+  .tweetlens-modal-content {
+    background: #192734;
+  }
+  
+  .tweetlens-modal-header {
+    border-bottom-color: #38444d;
+  }
+  
+  .tweetlens-modal-header h3 {
+    color: #ffffff;
+  }
+  
+  .tweetlens-modal-close {
+    color: #8899a6;
+  }
+  
+  .tweetlens-modal-close:hover {
+    color: #ffffff;
+  }
+  
+  .tweetlens-modal-label {
+    color: #8899a6;
+  }
+  
+  .tweetlens-modal-value {
+    color: #ffffff;
+  }
+  
+  .tweetlens-modal-tag {
+    background: #253341;
+    color: #1da1f2;
+  }
+  
+  .tweetlens-confidence-bar {
+    background: #38444d;
+  }
+  
+  .tweetlens-modal-reason {
+    background: #253341;
+    color: #e7e9ea;
+  }
+  
+  .tweetlens-modal-footer {
+    border-top-color: #38444d;
+  }
+  
+  .tweetlens-modal-meta {
+    color: #6e767d;
+  }
+}

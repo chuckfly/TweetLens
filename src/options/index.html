@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TweetLens 设置</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🔍 TweetLens 设置</h1>
+      <p class="subtitle">推文透视镜 - AI 驱动的推文分析工具</p>
+    </header>
+
+    <section class="card">
+      <h2>🔑 API 配置</h2>
+      
+      <div class="form-group">
+        <label for="baseURL">API Base URL</label>
+        <input type="text" id="baseURL" placeholder="https://generativelanguage.googleapis.com/v1beta">
+      </div>
+
+      <div class="form-group">
+        <label for="apiKey">API Key</label>
+        <div class="input-with-toggle">
+          <input type="password" id="apiKey" placeholder="输入你的 API Key">
+          <button type="button" id="toggleKey" class="btn-icon">👁️</button>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="model">模型</label>
+        <select id="model">
+          <option value="gemini-3-flash">Gemini 3 Flash (最新)</option>
+          <option value="gemini-2.5-flash">Gemini 2.5 Flash</option>
+          <option value="gemini-2.5-flash-lite">Gemini 2.5 Flash Lite</option>
+          <option value="gemini-2.0-flash">Gemini 2.0 Flash</option>
+          <option value="gemini-1.5-flash">Gemini 1.5 Flash</option>
+          <option value="gpt-4o-mini">GPT-4o Mini (OpenAI)</option>
+          <option value="gpt-4o">GPT-4o (OpenAI)</option>
+          <option value="custom">自定义模型...</option>
+        </select>
+      </div>
+
+      <div class="form-group" id="customModelGroup" style="display: none;">
+        <label for="customModel">自定义模型名称</label>
+        <input type="text" id="customModel" placeholder="例如: gemini-2.5-flash-thinking">
+      </div>
+
+      <div class="button-group">
+        <button type="button" id="testConnection" class="btn btn-secondary">测试连接</button>
+        <span id="testResult" class="test-result"></span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>⚙️ 分析设置</h2>
+      
+      <div class="form-group toggle-group">
+        <label for="enabled">启用插件</label>
+        <label class="toggle">
+          <input type="checkbox" id="enabled" checked>
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+
+      <div class="form-group toggle-group">
+        <label for="autoAnalyze">自动分析新推文</label>
+        <label class="toggle">
+          <input type="checkbox" id="autoAnalyze" checked>
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+
+      <div class="form-group">
+        <label for="analyzeDelay">分析延迟 (毫秒)</label>
+        <input type="number" id="analyzeDelay" value="500" min="0" max="5000" step="100">
+      </div>
+
+      <div class="form-group">
+        <label for="maxConcurrentRequests">并发请求上限</label>
+        <input type="number" id="maxConcurrentRequests" value="3" min="1" max="10" step="1">
+        <p class="hint">同时进行的分析请求数量上限，过高可能导致 API 被限流</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>🔧 内容过滤</h2>
+      
+      <div class="form-group toggle-group">
+        <label for="filterShortText">过滤短内容</label>
+        <label class="toggle">
+          <input type="checkbox" id="filterShortText" checked>
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+      
+      <div class="form-group">
+        <label for="minTextLength">最小字符数</label>
+        <input type="number" id="minTextLength" value="15" min="1" max="100" step="1">
+        <p class="hint">低于此字符数的推文将被跳过分析（节省 API 费用）</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>🎨 显示设置</h2>
+      
+      <div class="form-group">
+        <label for="tagPosition">标签位置</label>
+        <select id="tagPosition">
+          <option value="bottom">推文下方（默认）</option>
+          <option value="top">推文上方（作者头像下）</option>
+        </select>
+        <p class="hint">选择标签显示在推文的位置</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>🏷️ 标签过滤</h2>
+      <p class="hint" style="margin-bottom: 12px;">选择要隐藏的标签类别</p>
+      
+      <div class="checkbox-group" id="tagCategoryFilters">
+        <label class="checkbox-item">
+          <input type="checkbox" value="spectrum"> 政治光谱
+        </label>
+        <label class="checkbox-item">
+          <input type="checkbox" value="stance"> 立场倾向
+        </label>
+        <label class="checkbox-item">
+          <input type="checkbox" value="quality"> 信息质量
+        </label>
+        <label class="checkbox-item">
+          <input type="checkbox" value="rhetoric"> 修辞手法
+        </label>
+        <label class="checkbox-item">
+          <input type="checkbox" value="source"> 特殊来源
+        </label>
+        <label class="checkbox-item">
+          <input type="checkbox" value="risk"> 风险标签
+        </label>
+        <label class="checkbox-item">
+          <input type="checkbox" value="entity"> 实体标签
+        </label>
+        <label class="checkbox-item">
+          <input type="checkbox" value="domain"> 领域标签
+        </label>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>✍️ 自定义提示词</h2>
+      <p class="hint" style="margin-bottom: 12px;">自定义分析提示词（留空使用默认提示词）</p>
+      
+      <div class="form-group">
+        <label for="customPrompt">提示词内容</label>
+        <textarea id="customPrompt" rows="10" placeholder="留空使用默认提示词。如需自定义，请输入完整的分析提示词..."></textarea>
+        <p class="hint">
+          提示词末尾会自动添加推文内容。支持 Markdown 格式。
+          <button type="button" id="resetPrompt" class="btn-link">恢复默认</button>
+          <button type="button" id="viewDefaultPrompt" class="btn-link">查看默认提示词</button>
+        </p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>🗄️ 缓存管理</h2>
+      <div class="stats">
+        <p>已缓存: <strong id="cacheCount">0</strong> 条分析结果</p>
+        <p>API 调用: <strong id="apiCalls">0</strong> 次</p>
+        <p>缓存命中: <strong id="cacheHits">0</strong> 次</p>
+      </div>
+      <div class="button-group">
+        <button type="button" id="clearCache" class="btn btn-danger">清除缓存</button>
+        <button type="button" id="toggleHistory" class="btn btn-secondary">查看历史</button>
+      </div>
+      
+      <div id="historySection" class="history-section" style="display: none;">
+        <h3>最近分析记录</h3>
+        <div id="historyList" class="history-list"></div>
+      </div>
+    </section>
+
+    <div class="actions">
+      <button type="button" id="saveBtn" class="btn btn-primary">保存设置</button>
+      <span id="saveResult" class="save-result"></span>
+    </div>
+  </div>
+
+  <script type="module" src="index.ts"></script>
+</body>
+</html>
