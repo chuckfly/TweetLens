@@ -5,7 +5,7 @@
 ### 1. 构建插件
 
 ```bash
-cd /Users/jacklee/Projects/TweetLens
+cd TweetLens
 npm run build
 ```
 
@@ -207,4 +207,5 @@ npm run dev
 
 遇到问题？
 - 📧 提交 GitHub Issue
-- 📝 查看 PRD.md 了解技术细节
+- 📚 查看 [docs/README.md](./docs/README.md) 了解公开文档结构
+- 🤝 查看 [CONTRIBUTING.md](./CONTRIBUTING.md) 了解提交流程

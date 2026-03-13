@@ -56,7 +56,7 @@ if [ $? -eq 0 ]; then
     echo "7. 访问 x.com 测试！"
     echo ""
     echo "📖 查看 USAGE.md 了解详细使用说明"
-    echo "🧪 查看 TEST.md 了解测试清单"
+    echo "📚 查看 docs/README.md 了解公开文档与归档约定"
     echo ""
 else
     echo ""

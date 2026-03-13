@@ -8,16 +8,13 @@
 
 ### 1. 下载插件
 
-访问 [GitHub Releases](https://github.com/openAgi2/TweetLens/releases) 下载最新版本：
-
-- **文件名**：`TweetLens-v0.3.0.zip`
-- **大小**：约 200KB
+访问 [GitHub Releases](https://github.com/openAgi2/TweetLens/releases) 下载最新版本的 ZIP 附件。
 
 ### 2. 解压文件
 
 将下载的 ZIP 文件解压到任意目录，例如：
 ```
-/Users/你的用户名/TweetLens
+~/Downloads/TweetLens
 ```
 
 ⚠️ **重要**：解压后不要删除这个文件夹，Chrome 需要持续访问它。
@@ -184,7 +181,7 @@ npm run build
 
 **手动更新方法**：
 1. 访问 [GitHub Releases](https://github.com/openAgi2/TweetLens/releases)
-2. 下载最新版本
+2. 下载最新 release 附件
 3. 解压到原位置（覆盖旧文件）
 4. 访问 `chrome://extensions/`
 5. 点击 TweetLens 的刷新按钮 🔄
@@ -208,17 +205,12 @@ npm run build
 
 ---
 
-## 🐛 故障排查
-
-详细故障排查指南：[TROUBLESHOOTING.md](./TROUBLESHOOTING.md)
-
----
-
 ## 💬 反馈与支持
 
 - **GitHub Issues**: [提交问题](https://github.com/openAgi2/TweetLens/issues)
-- **文档**: [查看文档](https://github.com/openAgi2/TweetLens)
+- **文档索引**: [docs/README.md](./docs/README.md)
+- **贡献说明**: [CONTRIBUTING.md](./CONTRIBUTING.md)
 
 ---
 
-**安装遇到问题？**欢迎在 GitHub Issues 提问！
+**安装遇到问题？**请先查看本页常见问题与 [USAGE.md](./USAGE.md)，仍未解决再到 GitHub Issues 提问。
