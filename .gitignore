@@ -26,6 +26,9 @@ npm-debug.log*
 .cache/
 
 # Development docs (internal use only)
+docs/internal/
+archive/internal/
+internal/
 API-SUPPORT.md
 HANDOVER.md
 PRD.md

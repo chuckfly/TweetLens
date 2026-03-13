@@ -1,7 +1,24 @@
 {
   "name": "tweetlens",
   "version": "0.3.0",
-  "description": "推文透视镜 - 使用 AI 分析推文内容特征",
+  "description": "TweetLens - AI-powered Chrome extension for analyzing X (Twitter) content",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/openAgi2/TweetLens.git"
+  },
+  "bugs": {
+    "url": "https://github.com/openAgi2/TweetLens/issues"
+  },
+  "homepage": "https://github.com/openAgi2/TweetLens#readme",
+  "keywords": [
+    "chrome-extension",
+    "twitter",
+    "x",
+    "ai",
+    "gemini",
+    "content-analysis"
+  ],
   "type": "module",
   "scripts": {
     "dev": "vite",
