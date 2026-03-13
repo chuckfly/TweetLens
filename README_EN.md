@@ -5,11 +5,19 @@
 
 A Chrome browser extension that uses AI large language models to automatically analyze X (Twitter) tweet content, identifying political leanings, information quality, and potential risks.
 
+[中文说明](./README.md) · [Install Guide](./INSTALL.md) · [Usage Guide](./USAGE.md) · [Docs Index](./docs/README.md)
+
 ## 📦 Download & Installation
 
-[**📥 Download Latest Version (v0.3.0)**](https://github.com/openAgi2/TweetLens/releases/latest/download/TweetLens-v0.3.0.zip)
+[**📥 Download from the latest Releases page**](https://github.com/openAgi2/TweetLens/releases)
 
 Detailed installation steps: [INSTALL.md](./INSTALL.md)
+
+## Why this repository is public-ready
+
+- Configuration, cache, and local usage stats stay in the browser and do not rely on a TweetLens backend
+- Tweet content is sent only to the third-party model endpoint configured by the user and is not proxied through TweetLens servers
+- The public repository keeps user-facing and contributor-facing docs only; internal development process notes stay outside the public repo
 
 ## Features
 
@@ -57,6 +65,19 @@ npm run build
 3. Click "Test Connection" to verify configuration
 4. Save settings
 
+## Documentation
+
+- [INSTALL.md](./INSTALL.md) - installation and upgrade steps
+- [USAGE.md](./USAGE.md) - product usage and FAQ
+- [PRIVACY.md](./PRIVACY.md) - privacy and data handling
+- [CONTRIBUTING.md](./CONTRIBUTING.md) - contribution workflow
+- [SECURITY.md](./SECURITY.md) - responsible disclosure guidance
+- [docs/README.md](./docs/README.md) - docs index and internal archive policy
+
+## Contributing
+
+Issues and pull requests are welcome. Please run `npm run build` before submitting changes, and do not commit API keys, test accounts, private troubleshooting notes, or other internal materials.
+
 ## Tech Stack
 
 - TypeScript
@@ -66,4 +87,4 @@ npm run build
 
 ## License
 
-MIT
+[MIT](./LICENSE)

@@ -5,11 +5,19 @@
 
 一款 Chrome 浏览器插件，使用 AI 大模型自动分析 X (Twitter) 推文内容，识别政治倾向、信息质量和潜在风险。
 
+[English README](./README_EN.md) · [安装指南](./INSTALL.md) · [使用说明](./USAGE.md) · [文档索引](./docs/README.md)
+
 ## 📦 下载安装
 
-[**📥 下载最新版本 (v0.3.0)**](https://github.com/openAgi2/TweetLens/releases/latest/download/TweetLens-v0.3.0.zip)
+[**📥 前往 Releases 页面下载最新版本**](https://github.com/openAgi2/TweetLens/releases)
 
 详细安装步骤：[INSTALL.md](./INSTALL.md)
+
+## 为什么适合公开使用
+
+- 配置、缓存和本地统计保存在浏览器本地，不依赖 TweetLens 自建后端
+- 推文内容仅在分析时发送到用户自行配置的第三方模型 API，不经过 TweetLens 服务器中转
+- 仓库仅保留面向用户和贡献者的公开文档，内部研发过程文档不公开
 
 ## 功能特点
 
@@ -57,6 +65,19 @@ npm run build
 3. 点击「测试连接」验证配置
 4. 保存设置
 
+## 文档
+
+- [INSTALL.md](./INSTALL.md) - 安装与升级
+- [USAGE.md](./USAGE.md) - 使用说明与常见问题
+- [PRIVACY.md](./PRIVACY.md) - 隐私与数据处理说明
+- [CONTRIBUTING.md](./CONTRIBUTING.md) - 贡献指南
+- [SECURITY.md](./SECURITY.md) - 安全反馈说明
+- [docs/README.md](./docs/README.md) - 文档目录与内部归档约定
+
+## 参与贡献
+
+欢迎通过 Issue 和 Pull Request 参与改进。提交前请至少运行一次 `npm run build`，并避免提交 API Key、测试账号、内部排障笔记或其他非公开材料。
+
 ## 技术栈
 
 - TypeScript
@@ -66,4 +87,4 @@ npm run build
 
 ## 许可证
 
-MIT
+[MIT](./LICENSE)
